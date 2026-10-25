@@ -1,0 +1,39 @@
+.category-tiles {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 0.3rem 0 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.category-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1rem 1.4rem;
+  min-width: 90px;
+  color: var(--color-text);
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.category-tile:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 14px rgba(20, 83, 45, 0.1);
+  transform: translateY(-2px);
+}
+
+.category-icon {
+  font-size: 1.8rem;
+}
+
+.category-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}

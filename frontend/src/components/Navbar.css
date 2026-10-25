@@ -1,0 +1,124 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--color-text);
+}
+
+.leaf {
+  font-size: 1.8rem;
+  animation: sway 2s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+
+.logo-text-group {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--color-primary-dark);
+}
+
+.logo-subtext {
+  font-size: 0.75rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.navbar-search {
+  flex: 1;
+  display: flex;
+  min-width: 200px;
+  max-width: 500px;
+}
+
+.navbar-search input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px 0 0 8px;
+  font-size: 0.9rem;
+}
+
+.navbar-search button {
+  padding: 0.6rem 1.2rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.nav-greeting {
+  font-weight: bold;
+  color: var(--color-primary-dark);
+  margin-right: 0.3rem;
+}
+
+.nav-btn {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.nav-btn:hover {
+  border-color: var(--color-primary);
+}
+
+.nav-cart {
+  background-color: var(--color-primary-dark);
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cart-badge {
+  background: var(--color-lime);
+  color: var(--color-primary-dark);
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+.nav-admin-btn {
+  background-color: var(--color-lime);
+  color: var(--color-primary-dark);
+  border: none;
+  font-weight: 700;
+}
+
+.nav-admin-btn:hover {
+  background-color: var(--color-lime-dark);
+}

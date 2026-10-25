@@ -1,0 +1,575 @@
+.admin-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.admin-container h1 {
+  color: var(--color-primary-dark);
+  margin-bottom: 1.5rem;
+}
+
+.admin-denied {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.admin-denied button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.5rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Notification banner */
+.admin-notification-banner {
+  background: #fef3d7;
+  color: #7a5610;
+  border: 1px solid #f0d38a;
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.admin-notification-banner:hover {
+  background: #fdecc0;
+}
+
+/* Tabs */
+.admin-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--color-border);
+  padding-bottom: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.admin-tabs button {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  background: var(--color-white);
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  transition: all 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.admin-tabs button:hover {
+  background: var(--color-bg);
+  color: var(--color-primary-dark);
+}
+
+.admin-tabs button.active {
+  background-color: var(--color-primary-dark);
+  color: white;
+  box-shadow: 0 2px 8px rgba(20, 83, 45, 0.25);
+}
+
+/* Add product button */
+.admin-add-btn {
+  padding: 0.8rem 1.4rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(47, 133, 90, 0.25);
+  transition: background-color 0.15s ease;
+}
+
+.admin-add-btn:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Product form */
+.admin-product-form {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 16px rgba(20, 83, 45, 0.06);
+}
+
+.admin-product-form h3 {
+  margin: 0 0 0.3rem;
+  color: var(--color-primary-dark);
+  font-size: 1.3rem;
+}
+
+.admin-product-form input,
+.admin-product-form textarea,
+.admin-product-form select {
+  padding: 0.8rem 1rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease;
+  background: var(--color-white);
+}
+
+.admin-product-form input:focus,
+.admin-product-form textarea:focus,
+.admin-product-form select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.admin-form-row {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.admin-form-row input,
+.admin-form-row select {
+  flex: 1;
+}
+
+.admin-file-label {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--color-bg);
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+}
+
+.admin-product-form button[type="submit"] {
+  padding: 0.85rem;
+  background-color: var(--color-primary-dark);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: opacity 0.15s ease;
+}
+
+.admin-product-form button[type="submit"]:hover {
+  opacity: 0.9;
+}
+
+.admin-message {
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: var(--color-bg);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+}
+
+/* Product list */
+.admin-product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.admin-product-row {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: box-shadow 0.15s ease;
+}
+
+.admin-product-row:hover {
+  box-shadow: 0 4px 14px rgba(20, 83, 45, 0.1);
+}
+
+.admin-product-row img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--color-bg);
+}
+
+.admin-product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.admin-product-info strong {
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.admin-product-info span {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.admin-product-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.admin-product-actions button {
+  padding: 0.5rem 1rem;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-white);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.15s ease;
+}
+
+.admin-product-actions button:first-child:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary-dark);
+}
+
+.delete-btn {
+  color: var(--color-danger) !important;
+  border-color: rgba(208, 0, 0, 0.3) !important;
+}
+
+.delete-btn:hover {
+  background: rgba(208, 0, 0, 0.06) !important;
+}
+
+/* Orders */
+.admin-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.admin-order-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-order-row strong {
+  color: var(--color-primary-dark);
+  font-size: 1rem;
+}
+
+.admin-order-row p {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.status-select {
+  padding: 0.6rem 1rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-bg);
+  color: var(--color-primary-dark);
+  font-weight: bold;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+/* Users list */
+.admin-users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.admin-user-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: all 0.15s ease;
+}
+
+.admin-user-row:hover {
+  box-shadow: 0 4px 16px rgba(20, 83, 45, 0.12);
+  transform: translateY(-2px);
+}
+
+.admin-user-row strong {
+  color: var(--color-text);
+  font-size: 1rem;
+}
+
+.admin-user-row p {
+  margin: 0.2rem 0 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.user-role-badge {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  background: var(--color-lime);
+  color: var(--color-primary-dark);
+  text-transform: capitalize;
+}
+
+/* User detail view */
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 1.2rem;
+  padding: 0;
+  font-size: 0.95rem;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.user-detail-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.8rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 4px 16px rgba(20, 83, 45, 0.06);
+}
+
+.user-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.user-detail-header h2 {
+  margin: 0;
+  color: var(--color-primary-dark);
+}
+
+.edit-address-btn {
+  background: var(--color-bg);
+  border: 1.5px solid var(--color-border);
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--color-primary-dark);
+}
+
+.edit-address-btn:hover {
+  border-color: var(--color-primary);
+}
+
+.user-detail-card p {
+  margin: 0.5rem 0;
+  color: var(--color-text);
+}
+
+.user-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.user-edit-form label {
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: var(--color-primary-dark);
+  margin-top: 0.5rem;
+}
+
+.user-edit-form input {
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.user-edit-form .admin-form-row > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.user-edit-form .admin-form-row {
+  margin-top: 0.5rem;
+}
+
+.user-edit-form button[type="submit"] {
+  background-color: var(--color-primary-dark);
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  flex: 1;
+}
+
+.cancel-btn {
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1.5px solid var(--color-border) !important;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  flex: 1;
+}
+
+.user-orders-heading {
+  color: var(--color-primary-dark);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* Blocked emails */
+.blocked-emails-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Support tab */
+.admin-support-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-query-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.admin-query-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.admin-query-email {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.admin-query-message {
+  margin: 0.4rem 0;
+  color: var(--color-text);
+}
+
+.admin-query-date {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin: 0 0 0.6rem;
+}
+
+.admin-reply-box {
+  background: var(--color-bg);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin: 0.6rem 0;
+}
+
+.admin-reply-box strong {
+  font-size: 0.8rem;
+  color: var(--color-primary-dark);
+}
+
+.admin-reply-box p {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+
+.admin-action-btn {
+  padding: 0.5rem 1.1rem;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-white);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.admin-action-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary-dark);
+}
+
+.reply-input-row {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.reply-input-row input {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.55rem 0.9rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.reply-input-row button {
+  padding: 0.55rem 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--color-primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-reply-btn {
+  background: var(--color-bg) !important;
+  color: var(--color-text) !important;
+}

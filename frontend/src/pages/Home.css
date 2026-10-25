@@ -1,0 +1,118 @@
+.home-page {
+  padding: 1.5rem 2rem;
+}
+
+.promo-banner {
+  background-color: var(--color-primary-dark);
+  color: white;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.promo-tag {
+  background: var(--color-lime);
+  color: var(--color-primary-dark);
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.promo-banner h2 {
+  margin: 0.4rem 0 0.2rem;
+}
+
+.promo-banner p {
+  margin: 0;
+  color: #d8f3dc;
+  font-size: 0.9rem;
+}
+
+.home-layout {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.home-sidebar {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 1.2rem;
+  width: 220px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.home-sidebar h3 {
+  margin: 0 0 0.5rem;
+  color: var(--color-primary-dark);
+}
+
+.home-sidebar label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.home-sidebar select {
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.sidebar-welcome {
+  margin-top: 1.2rem;
+  background: var(--color-bg);
+  border-radius: 8px;
+  padding: 0.8rem;
+}
+
+.welcome-name {
+  font-weight: bold;
+  color: var(--color-primary-dark);
+  margin: 0 0 0.3rem;
+}
+
+.welcome-address {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.home-main {
+  flex: 1;
+}
+
+.curated-label {
+  color: var(--color-primary);
+  font-weight: bold;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.home-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1.5rem;
+}
+
+.home-heading-row h1 {
+  color: var(--color-text);
+  margin: 0.2rem 0;
+}
+
+.product-count {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}

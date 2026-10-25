@@ -1,0 +1,27 @@
+:root {
+  --color-primary-dark: #14532d;
+  --color-primary: #2f855a;
+  --color-lime: #bef264;
+  --color-lime-dark: #84cc16;
+  --color-bg: #f3f9ee;
+  --color-white: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #6b7a6f;
+  --color-border: #e2e8e0;
+  --color-danger: #d00000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+a {
+  text-decoration: none;
+}
